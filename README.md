@@ -31,6 +31,10 @@ O projeto usa o framework Arduino para ESP32 e é compilado com PlatformIO. O si
 
 As dependências do firmware estão declaradas em `platformio.ini`.
 
+## Arquitetura IoT
+
+![Arquitetura Iot](docs/images/Architeture-IoT.svg)
+
 ## 🚀 Como executar
 
 1. Instale o Visual Studio Code e a extensão **PlatformIO IDE**.
